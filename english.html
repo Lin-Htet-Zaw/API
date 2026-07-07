@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite English Academy | Professional Kids Learning</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-blue: #0052CC; /* Corporate Blue */
+            --dark-navy: #091E42;
+            --light-gray: #F4F5F7;
+            --white: #FFFFFF;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            color: var(--dark-navy);
+            background-color: var(--white);
+            line-height: 1.6;
+        }
+
+        /* --- HEADER & CONTACT BAR --- */
+        header {
+            background: var(--white);
+            padding: 15px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #ebecf0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .brand { font-size: 24px; font-weight: 700; color: var(--primary-blue); letter-spacing: -1px; }
+
+        .contact-links a {
+            text-decoration: none;
+            color: var(--dark-navy);
+            font-weight: 600;
+            margin-left: 20px;
+            font-size: 14px;
+            border: 1px solid #dfe1e6;
+            padding: 8px 15px;
+            border-radius: 5px;
+        }
+
+        /* --- HERO SECTION (VPS Style) --- */
+        .hero {
+            background: linear-gradient(rgba(9, 30, 66, 0.8), rgba(9, 30, 66, 0.8)), 
+                        url('https://images.unsplash.com/photo-1577891772427-69d5c3ffaa74?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            color: white;
+            padding: 120px 10%;
+            text-align: left;
+        }
+
+        .hero h1 { font-size: 48px; margin-bottom: 20px; max-width: 700px; }
+        .hero p { font-size: 20px; max-width: 600px; opacity: 0.9; margin-bottom: 30px; }
+
+        .btn-main {
+            background: var(--primary-blue);
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 700;
+            display: inline-block;
+        }
+
+        /* --- INFO GRID (Teaching Style & Activity) --- */
+        .section { padding: 80px 10%; text-align: center; }
+        .section h2 { font-size: 32px; margin-bottom: 50px; position: relative; padding-bottom: 15px; }
+        .section h2::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 60px; height: 3px; background: var(--primary-blue); }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--light-gray);
+            padding: 40px 30px;
+            border-radius: 8px;
+            text-align: left;
+            transition: 0.3s;
+        }
+
+        .card:hover { background: var(--white); box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .card h3 { color: var(--primary-blue); margin-bottom: 15px; }
+
+        /* --- TEACHING STYLE (Large Block) --- */
+        .feature-block {
+            display: flex;
+            background: #FAFBFC;
+            padding: 60px 10%;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .feature-text { flex: 1; }
+        .feature-image { flex: 1; border-radius: 10px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        .feature-image img { width: 100%; display: block; }
+
+        /* --- CONTACT FOOTER (VPS Style) --- */
+        .footer-cta {
+            background: var(--dark-navy);
+            color: white;
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        .footer-grid {
+            display: flex;
+            justify-content: center;
+            gap: 100px;
+            margin-top: 40px;
+        }
+
+        .contact-box h4 { color: var(--primary-blue); text-transform: uppercase; font-size: 14px; margin-bottom: 10px; }
+        .contact-box p { font-size: 24px; font-weight: 700; margin: 0; }
+        .contact-box a { color: white; text-decoration: none; }
+
+        footer { background: #071427; color: #7a869a; padding: 20px 10%; font-size: 13px; text-align: center; border-top: 1px solid rgba(255,255,255,0.1); }
+
+        @media (max-width: 768px) {
+            .grid, .feature-block, .footer-grid { flex-direction: column; grid-template-columns: 1fr; }
+            .hero h1 { font-size: 32px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="brand">ELITE ENGLISH</div>
+        <div class="contact-links">
+            <a href="mailto:info@englishschool.com">Email Us</a>
+            <a href="tel:+95912345678" style="background: var(--primary-blue); color: white; border: none;">Call +95 9 123 45678</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1>Global Standard English for Kids Under 10</h1>
+        <p>Expert-led English education in Myanmar. We provide a solid foundation for your child's future with native-level curriculum.</p>
+        <a href="#contact" class="btn-main">Enrol Now</a>
+    </section>
+
+    <section class="section">
+        <h2>Activity Classes</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Phonics Master</h3>
+                <p>Focused on correct pronunciation and reading fluency using international standards.</p>
+            </div>
+            <div class="card">
+                <h3>Creative Speech</h3>
+                <p>Weekly drama and public speaking sessions to build confidence in young learners.</p>
+            </div>
+            <div class="card">
+                <h3>Academic Writing</h3>
+                <p>Grammar and vocabulary building through storytelling and structured writing tasks.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="feature-block">
+        <div class="feature-text">
+            <h2>Our Teaching Style</h2>
+            <p>We utilize a <strong>High-Engagement Teaching Methodology</strong>. Instead of traditional memorization, we focus on:</p>
+            <ul>
+                <li><strong>Interactive Immersion:</strong> Constant dialogue in English.</li>
+                <li><strong>Visual Learning:</strong> Advanced multimedia tools for children.</li>
+                <li><strong>Cognitive Play:</strong> Learning grammar through logical games.</li>
+            </ul>
+        </div>
+        <div class="feature-image">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=80" alt="Teaching">
+        </div>
+    </section>
+
+    <section class="footer-cta" id="contact">
+        <h2>Ready to upgrade your child's future?</h2>
+        <div class="footer-grid">
+            <div class="contact-box">
+                <h4>Call our Hotline</h4>
+                <p><a href="tel:+95912345678">+95 9 123 45678</a></p>
+            </div>
+            <div class="contact-box">
+                <h4>Email Support</h4>
+                <p><a href="mailto:info@school.com">info@school.com</a></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Elite English Academy Myanmar. Professional Language Education for Children.
+    </footer>
+
+</body>
+</html>

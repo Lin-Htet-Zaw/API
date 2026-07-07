@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Academy | Kids English School</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #4A90E2; 
+            --secondary: #F5A623;
+            --success: #7ED321;
+            --dark: #333333;
+            --light-gray: #f4f7f6;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        /* --- CONTACT TOP BAR --- */
+        .top-bar {
+            background: var(--primary);
+            color: white;
+            padding: 10px 8%;
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .top-bar a { color: white; text-decoration: none; margin-left: 20px; }
+
+        /* --- NAVIGATION --- */
+        nav {
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo { font-family: 'Fredoka', sans-serif; font-size: 1.8rem; font-weight: bold; color: var(--primary); }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            padding: 100px 8%;
+            background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)), 
+                        url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+        }
+
+        .hero h1 { font-family: 'Fredoka', sans-serif; font-size: 3.5rem; margin-bottom: 20px; color: var(--primary); }
+        .hero p { font-size: 1.3rem; max-width: 800px; margin: 0 auto 30px; }
+
+        /* --- INFO SECTIONS --- */
+        .info-container { padding: 80px 8%; }
+        .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; margin-bottom: 80px; }
+        
+        .info-text h2 { font-family: 'Fredoka', sans-serif; font-size: 2.5rem; color: var(--secondary); }
+        .info-text p { font-size: 1.1rem; color: #666; }
+
+        .image-box img { width: 100%; border-radius: 20px; box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+
+        /* --- CONTACT SECTION (BIG & ATTRACTIVE) --- */
+        .contact-card {
+            background: var(--primary);
+            color: white;
+            padding: 80px 8%;
+            text-align: center;
+            border-radius: 50px;
+            margin: 0 8% 80px;
+        }
+
+        .contact-card h2 { font-family: 'Fredoka', sans-serif; font-size: 3rem; margin-bottom: 40px; }
+        
+        .contact-methods {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .method {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 20px;
+            min-width: 300px;
+            transition: 0.3s;
+        }
+
+        .method:hover { background: rgba(255,255,255,0.2); transform: translateY(-5px); }
+
+        .method h3 { margin-top: 0; color: var(--secondary); font-size: 1.5rem; }
+        .method a { color: white; text-decoration: none; font-size: 1.4rem; font-weight: bold; }
+
+        footer { text-align: center; padding: 40px; background: #eee; font-size: 0.9rem; }
+
+        @media (max-width: 768px) {
+            .info-grid { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 2.5rem; }
+            .top-bar { flex-direction: column; text-align: center; gap: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <span>📍 Open Monday - Saturday (8 AM - 6 PM)</span>
+        <div>
+            <a href="tel:+959961068980">📞 Call: +959961068980</a>
+            <a href="hsuthinzarkyaw2k@gmail.com">✉️ Email: hsuthinzarkyaw2k2@gmail.com</a>
+        </div>
+    </div>
+
+    <nav>
+        <div class="logo">🌟 Learn English with Teacher Iris</div>
+        <div class="nav-links">
+            <strong>Contact us today for our class!</strong>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Building a Brighter Future with English</h1>
+        <p>Expert English language tuition for children aged 3 to 10 years old. We use certified Cambridge materials and fun, engaging methods.</p>
+    </header>
+
+    <section class="info-container">
+        <div class="info-grid">
+            <div class="info-text">
+                <h2>Experienced Teaching</h2>
+                <p>Our teachers specialize in early childhood education. We understand that children under 10 learn best through curiosity and play. We provide a safe, nurturing environment where your child can flourish.</p>
+                <ul>
+                    <li>Small class sizes (Max 8 students)</li>
+                    <li>Native-level speaking standards</li>
+                    <li>Regular progress reports for parents</li>
+                </ul>
+            </div>
+            <div class="image-box">
+                <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=80" alt="Teaching">
+            </div>
+        </div>
+
+        <div class="info-grid" style="direction: rtl;">
+            <div class="info-text" style="direction: ltr;">
+                <h2>Interactive Curriculum</h2>
+                <p>We don't just use textbooks. Our lessons include digital storytelling, music, and interactive games that keep children excited about coming to class every single day.</p>
+                <p>Our goal is to build <strong>Speaking, Listening, Reading, and Writing</strong> skills simultaneously.</p>
+            </div>
+            <div class="image-box">
+                <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=600&q=80" alt="Books">
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-card">
+        <h2>Ready to Join Our Family?</h2>
+        <p style="margin-bottom: 40px; font-size: 1.2rem;">Contact us now to book a free assessment and trial lesson for your child.</p>
+        
+        <div class="contact-methods">
+            <div class="method">
+                <h3>Call or WhatsApp</h3>
+                <a href="tel:+1234567890">+1 234 567 890</a>
+            </div>
+            <div class="method">
+                <h3>Send an Email</h3>
+                <a href="mailto:hello@englishstars.com">hello@englishstars.com</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 English Stars Academy | Professional English for Kids under 10.</p>
+    </footer>
+
+</body>
+</html>

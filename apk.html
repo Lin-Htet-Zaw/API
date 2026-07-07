@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #2c3e50; /* Deep background to make games pop */
+            font-family: 'Comic Sans MS', cursive; /* Child-friendly */
+            overflow: hidden; /* No scrolling in an app */
+            user-select: none; /* Kids can't highlight text */
+        }
+
+        /* The App Header (Profile & Progress) */
+        .app-header {
+            height: 80px;
+            background: #f1c40f;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 40px;
+            box-shadow: 0 5px 0 #d4ac0d;
+        }
+
+        /* The "Stage" where the games live */
+        .game-stage {
+            height: calc(100vh - 80px);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: url('https://www.transparenttextures.com/patterns/cartographer.png');
+        }
+
+        /* Big Game Buttons */
+        .game-menu {
+            display: flex;
+            gap: 40px;
+        }
+
+        .game-btn {
+            width: 200px;
+            height: 250px;
+            background: white;
+            border-radius: 30px;
+            border: 8px solid #3498db;
+            cursor: pointer;
+            transition: transform 0.2s;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .game-btn:hover { transform: scale(1.1) rotate(2deg); }
+        .game-btn i { font-size: 80px; margin-bottom: 20px; }
+        .game-btn span { font-weight: bold; font-size: 20px; color: #34495e; }
+
+        /* The Close App Button */
+        .exit-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 10px 20px;
+            background: #e74c3c;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="app-header">
+        <div style="font-size: 24px; font-weight: bold;">Level: Explorer 🌟</div>
+        <div style="font-size: 24px; font-weight: bold;">Score: 2500</div>
+    </div>
+
+    <div class="game-stage">
+        <div class="game-menu">
+            <div class="game-btn" onclick="startGame('alphabet')">
+                <span>🍎</span>
+                <span>ABC Game</span>
+            </div>
+            <div class="game-btn" style="border-color: #e67e22;" onclick="startGame('numbers')">
+                <span>🔢</span>
+                <span>123 Count</span>
+            </div>
+            <div class="game-btn" style="border-color: #2ecc71;" onclick="startGame('animals')">
+                <span>🦁</span>
+                <span>Zoo Words</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="exit-btn" onclick="window.close()">Quit App</div>
+
+    <script>
+        function startGame(type) {
+            alert("Starting " + type + " game! (Loading Game Engine...)");
+            // In a real app, this would hide the menu and start the Phaser game
+        }
+    </script>
+</body>
+</html>
